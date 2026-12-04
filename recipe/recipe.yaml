@@ -14,7 +14,7 @@ source:
 
 build:
   # Windows build has to be fixed
-  number: 3
+  number: 4
   skip: win
 
 requirements:
